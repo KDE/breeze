@@ -3636,11 +3636,14 @@ QSize Style::menuItemSizeFromContents(const QStyleOption *option, const QSize &c
                                                          : menuItemOption->maxIconWidth;
         }
 
-        int leftColumnWidth = 0;
+        // left text margin, always applied in drawMenuItemControl
+        int leftColumnWidth = Metrics::MenuItem_TextLeftMargin;
 
-        // add icon width
+        // add icon width, or the extra left margin used when there is no icon column
         if (iconWidth > 0) {
             leftColumnWidth += iconWidth + Metrics::MenuItem_ItemSpacing;
+        } else {
+            leftColumnWidth += Metrics::MenuItem_ExtraLeftMargin;
         }
 
         // add checkbox indicator width
