@@ -210,7 +210,7 @@ private:
         }
 
     private:
-        QPair<QString, QString> _exception;
+        std::pair<QString, QString> _exception;
 
         friend size_t qHash(const ExceptionId &value, size_t seed = 0)
         {

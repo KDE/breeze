@@ -723,10 +723,10 @@ qreal Decoration::captionHeight() const
 }
 
 //________________________________________________________________
-QPair<QRectF, Qt::Alignment> Decoration::captionRect() const
+std::pair<QRectF, Qt::Alignment> Decoration::captionRect() const
 {
     if (hideTitleBar()) {
-        return qMakePair(QRectF(), Qt::AlignCenter);
+        return std::make_pair(QRectF(), Qt::AlignCenter);
     } else {
         const qreal leftOffset =
             KDecoration3::snapToPixelGrid(m_leftButtons->buttons().isEmpty() ? Metrics::TitleBar_SideMargin * settings()->smallSpacing()
@@ -744,13 +744,13 @@ QPair<QRectF, Qt::Alignment> Decoration::captionRect() const
 
         switch (m_internalSettings->titleAlignment()) {
         case InternalSettings::AlignLeft:
-            return qMakePair(maxRect, Qt::AlignVCenter | Qt::AlignLeft);
+            return std::make_pair(maxRect, Qt::AlignVCenter | Qt::AlignLeft);
 
         case InternalSettings::AlignRight:
-            return qMakePair(maxRect, Qt::AlignVCenter | Qt::AlignRight);
+            return std::make_pair(maxRect, Qt::AlignVCenter | Qt::AlignRight);
 
         case InternalSettings::AlignCenter:
-            return qMakePair(maxRect, Qt::AlignCenter);
+            return std::make_pair(maxRect, Qt::AlignCenter);
 
         default:
         case InternalSettings::AlignCenterFullWidth: {
@@ -764,11 +764,11 @@ QPair<QRectF, Qt::Alignment> Decoration::captionRect() const
             boundingRect.moveLeft((size().width() - boundingRect.width()) / 2);
 
             if (boundingRect.left() < leftOffset) {
-                return qMakePair(maxRect, Qt::AlignVCenter | Qt::AlignLeft);
+                return std::make_pair(maxRect, Qt::AlignVCenter | Qt::AlignLeft);
             } else if (boundingRect.right() > size().width() - rightOffset) {
-                return qMakePair(maxRect, Qt::AlignVCenter | Qt::AlignRight);
+                return std::make_pair(maxRect, Qt::AlignVCenter | Qt::AlignRight);
             } else {
-                return qMakePair(fullRect, Qt::AlignCenter);
+                return std::make_pair(fullRect, Qt::AlignCenter);
             }
         }
         }

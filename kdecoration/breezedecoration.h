@@ -98,7 +98,7 @@ private Q_SLOTS:
 
 private:
     //* return the rect in which caption will be drawn
-    QPair<QRectF, Qt::Alignment> captionRect() const;
+    std::pair<QRectF, Qt::Alignment> captionRect() const;
 
     void createButtons();
     void paintTitleBar(QPainter *painter, const QRectF &repaintRegion);

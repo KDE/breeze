@@ -144,6 +144,10 @@ function(build_Qt6)
         IconThemes
         WindowSystem)
 
+    if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+        add_definitions(-DQT_NO_QPAIR)
+    endif()
+
     if(BUILD_WITH_QTQUICK)
         find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS Quick)
     endif()
