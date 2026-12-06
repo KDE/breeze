@@ -47,6 +47,7 @@
         "Description[tr]": "Pencere dekorasyonlarının görünüşünü değiştirin",
         "Description[ug]": "كۆزنەك بېزىكىنىڭ قىياپىتىنى ئۆزگەرتىدۇ",
         "Description[uk]": "Внесення змін до обрамлення вікон",
+        "Description[uz]": "Oyna bezaklarining taşqi körinişini özgartiriş",
         "Description[zh_CN]": "调整窗口装饰外观",
         "Description[zh_TW]": "修改視窗裝飾的外觀",
         "Icon": "preferences-system-windows",
@@ -98,6 +99,7 @@
         "Name[tr]": "Esinti Pencere Dekorasyonu",
         "Name[ug]": "مەيىن شامال كۆزنەك بېزىكى",
         "Name[uk]": "Обрамлення вікон Breeze",
+        "Name[uz]": "Breeze oyna bezagi",
         "Name[zh_CN]": "Breeze 微风窗口装饰",
         "Name[zh_TW]": "Breeze 視窗裝飾",
         "ServiceTypes": [
@@ -150,6 +152,7 @@
     "X-KDE-Keywords[tr]": "breeze,esinti,dekorasyon",
     "X-KDE-Keywords[ug]": "breeze,decoration,مەيىن شامال,بېزەك,زىننەت",
     "X-KDE-Keywords[uk]": "breeze,decoration,бриз,декорації,декорація,обрамлення",
+    "X-KDE-Keywords[uz]": "breeze,bezak,bezaklar",
     "X-KDE-Keywords[zh_CN]": "breeze,weifeng,zhuangshi,xiushi,微风,装饰,修饰",
     "X-KDE-Keywords[zh_TW]": "breeze,裝飾",
     "X-KDE-ParentApp": "kcontrol",

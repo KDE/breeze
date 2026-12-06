@@ -55,6 +55,7 @@ Name[tg]=Насим
 Name[tr]=Esinti
 Name[ug]=مەيىن شامال
 Name[uk]=Breeze
+Name[uz]=Breeze
 Name[zh_CN]=Breeze 微风
 Name[zh_TW]=Breeze
 ConfigPage=kstyle_config/breezestyleconfig
@@ -113,6 +114,7 @@ Comment[tg]=Услуби виҷет барои сохторҳои KDE
 Comment[tr]=KDE Frameworks için araç takımı stili
 Comment[ug]=KDE قۇرۇلمىسىنىڭ ئەپچە ئۇسلۇبى
 Comment[uk]=Стиль віджетів KDE Frameworks
+Comment[uz]=KDE Frameworks uçun vidjetlar uslubi
 Comment[zh_CN]=KDE 框架的窗口部件外观样式
 Comment[zh_TW]=KDE Frameworks 的元件樣式
 [KDE]
