@@ -185,9 +185,9 @@ msgid ""
 "edges. Scrollbars and window close buttons will shift positions and will not "
 "touch screen edges."
 msgstr ""
-"Šis iestatījums ļauj mainīt logu izmēro no loga malām, pieskaroties ekrāna "
-"malām. Ritjoslas un logu aizvēršanas pogas mainīs savu atrašanās vietu un "
-"vairs nepieskaries ekrāna malām."
+"Šis iestatījums ļauj mainīt loga izmēru, velkot aiz tām loga malām, kas "
+"pieskaras ekrāna malām. Ritjoslas un logu aizvēršanas pogas mainīs savu "
+"atrašanās vietu un vairs nepieskarsies ekrāna malām."
 
 #. i18n: ectx: property (text), widget (QCheckBox, drawBackgroundGradient)
 #: config/ui/breezeconfigurationui.ui:162
@@ -199,7 +199,7 @@ msgstr "Zīmēt virsrakstjoslas fona gradientu"
 #: config/ui/breezeconfigurationui.ui:169
 #, kde-format
 msgid "Round bottom corners of windows with no borders"
-msgstr "Apaļi apakšējie stūri logiem bez apmalēm"
+msgstr "Noapaļot apakšējos stūrus logiem bez apmalēm"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_4)
 #: config/ui/breezeconfigurationui.ui:177
@@ -318,7 +318,7 @@ msgstr "Nav sānu apmaļu"
 #, kde-format
 msgctxt "@item:inlistbox Border size:"
 msgid "Tiny"
-msgstr "Šauras"
+msgstr "Mazas"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
 #: config/ui/breezeexceptiondialog.ui:122
@@ -332,35 +332,35 @@ msgstr "Normālas"
 #, kde-format
 msgctxt "@item:inlistbox Border size:"
 msgid "Large"
-msgstr "Platas"
+msgstr "Lielas"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
 #: config/ui/breezeexceptiondialog.ui:132
 #, kde-format
 msgctxt "@item:inlistbox Border size:"
 msgid "Very Large"
-msgstr "Platākas"
+msgstr "Ļoti lielas"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
 #: config/ui/breezeexceptiondialog.ui:137
 #, kde-format
 msgctxt "@item:inlistbox Border size:"
 msgid "Huge"
-msgstr "Daudz platākas"
+msgstr "Milzīgas"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
 #: config/ui/breezeexceptiondialog.ui:142
 #, kde-format
 msgctxt "@item:inlistbox Border size:"
 msgid "Very Huge"
-msgstr "Pavisam platas"
+msgstr "Pavisam milzīgas"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
 #: config/ui/breezeexceptiondialog.ui:147
 #, kde-format
 msgctxt "@item:inlistbox Border size:"
 msgid "Oversized"
-msgstr "Visplatākās"
+msgstr "Pārmērīgi lielas"
 
 #. i18n: ectx: property (text), widget (QPushButton, moveUpButton)
 #: config/ui/breezeexceptionlistwidget.ui:70
