@@ -10,7 +10,6 @@ Dependencies:
     'frameworks/kguiaddons': '@latest-kf6'
     'frameworks/ki18n': '@latest-kf6'
     'frameworks/kiconthemes': '@latest-kf6'
-    'frameworks/kirigami': '@latest-kf6'
     'frameworks/kwindowsystem': '@latest-kf6'
     'frameworks/kcolorscheme': '@latest-kf6'
 
