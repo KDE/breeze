@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the breeze package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: breeze\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:53+0000\n"
-"PO-Revision-Date: 2026-01-19 16:10+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -48,7 +49,7 @@ msgstr "Noņemt"
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
 msgid "Warning - Breeze Settings"
-msgstr "Uzmanību — „Breeze“ iestatījumi"
+msgstr "Brīdinājums — „Breeze“ iestatījumi"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
@@ -86,7 +87,7 @@ msgstr "Ieslēgt/izslēgt šo izņēmumu"
 #: config/ui/breezeconfigurationui.ui:36
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: config/ui/breezeconfigurationui.ui:45
@@ -175,7 +176,7 @@ msgstr "Zīmēt apli ap aizvēršanas pogu"
 #: config/ui/breezeconfigurationui.ui:125
 #, kde-format
 msgid "Draw border on maximized and tiled windows"
-msgstr "Zīmēt apmali maksimizētiem un flīzētiem logiem"
+msgstr "Zīmēt apmali maksimizētiem un izklātiem logiem"
 
 #. i18n: ectx: property (text), widget (QLabel, drawBorderOnMaximizedWindowsHelpLabel)
 #: config/ui/breezeconfigurationui.ui:150
@@ -325,7 +326,7 @@ msgstr "Mazas"
 #, kde-format
 msgctxt "@item:inlistbox Border size:"
 msgid "Normal"
-msgstr "Normālas"
+msgstr "Parastas"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
 #: config/ui/breezeexceptiondialog.ui:127
