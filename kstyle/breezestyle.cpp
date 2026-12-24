@@ -1529,6 +1529,9 @@ void Style::drawControl(ControlElement element, const QStyleOption *option, QPai
         case QStyle::CE_Splitter:
             fcn = &Style::drawSplitterControl;
             break;
+        case QStyle::CE_ItemViewItem:
+            fcn = &Style::drawItemViewItem;
+            break;
 
         // fallback
         default:
@@ -7585,6 +7588,35 @@ bool Style::drawSplitterControl(const QStyleOption *option, QPainter *painter, [
     painter->setPen(Qt::NoPen);
     painter->drawRect(option->rect);
     return true;
+}
+
+//______________________________________________________________
+bool Style::drawItemViewItem(const QStyleOption *option, QPainter *painter, const QWidget *widget) const
+{
+    if (const auto *opt = qstyleoption_cast<const QStyleOptionViewItem *>(option)) {
+        if (opt->state.testFlag(State_Enabled) && opt->state.testFlag(State_Selected) && !opt->state.testFlag(State_Active) && !opt->icon.isNull()) {
+            const QColor inactiveHighlightText = opt->palette.color(QPalette::Inactive, QPalette::HighlightedText);
+            const QColor activeHighlightText = opt->palette.color(QPalette::Active, QPalette::HighlightedText);
+            const QColor normalText = opt->palette.color(QPalette::Inactive, QPalette::Text);
+
+            // Use QIcon::Normal if the inactive highlighted text is closer to normal text than to active highlighted text
+            const bool useNormalMode =
+                KColorUtils::contrastRatio(inactiveHighlightText, normalText) < KColorUtils::contrastRatio(inactiveHighlightText, activeHighlightText);
+
+            if (useNormalMode) {
+                QStyleOptionViewItem optCopy(*opt);
+                const qreal dpr = widget ? widget->devicePixelRatioF() : qApp->devicePixelRatio();
+                const QIcon::State iconState = opt->state.testFlag(State_Open) ? QIcon::On : QIcon::Off;
+                QPixmap pixmap = optCopy.icon.pixmap(optCopy.decorationSize * dpr, QIcon::Normal, iconState);
+                pixmap.setDevicePixelRatio(dpr);
+                optCopy.icon = QIcon(pixmap);
+                ParentStyleClass::drawControl(CE_ItemViewItem, &optCopy, painter, widget);
+                return true;
+            }
+        }
+    }
+
+    return false;
 }
 
 //______________________________________________________________
