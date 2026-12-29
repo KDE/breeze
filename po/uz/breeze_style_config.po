@@ -49,7 +49,7 @@ msgstr "&Klaviatura tezkor tugmalari körinuvçanligi:"
 #: ui/breezestyleconfig.ui:85
 #, kde-format
 msgid "Always hide"
-msgstr "Har doim yariş"
+msgstr "Har doim yaşiriş"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, _mnemonicsMode)
 #: ui/breezestyleconfig.ui:90
@@ -172,7 +172,7 @@ msgstr "Ikkita tugma"
 #: ui/breezestyleconfig.ui:315
 #, kde-format
 msgid "Transparency"
-msgstr "Şaffoflik (Şaffoflik/Tiniqlik)"
+msgstr "Şaffoflik"
 
 #. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel)
 #: ui/breezestyleconfig.ui:336
@@ -184,7 +184,7 @@ msgstr "Şaffof"
 #: ui/breezestyleconfig.ui:362
 #, kde-format
 msgid "Opaque"
-msgstr "Noş Favqulodda / Xira"
+msgstr "Noşaffof"
 
 #. i18n: ectx: property (text), widget (QLabel, _menuGroupDescription)
 #: ui/breezestyleconfig.ui:373

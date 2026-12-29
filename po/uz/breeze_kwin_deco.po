@@ -295,7 +295,7 @@ msgstr "Çegara ölçami:"
 #: config/ui/breezeexceptiondialog.ui:96
 #, kde-format
 msgid "Hide window title bar"
-msgstr "Oyna sarlavhasi satrini yariş"
+msgstr "Oyna sarlavhasi satrini yaşiriş"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
 #: config/ui/breezeexceptiondialog.ui:107
@@ -370,7 +370,7 @@ msgstr "Yuqoriga köçiriş"
 #: config/ui/breezeexceptionlistwidget.ui:77
 #, kde-format
 msgid "Move Down"
-msgstr "Oynani joyidan köçiriş"
+msgstr "Pastga köçiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, addButton)
 #: config/ui/breezeexceptionlistwidget.ui:84
